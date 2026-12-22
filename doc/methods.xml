@@ -231,7 +231,7 @@ gap> List( last[ 1 ], p -> [ Factors( p - 1 ), Factors( p + 1 ) ] );
     of two points <M>p_1</M> and&nbsp;<M>p_2</M> as follows:
     If <M>p_1 \neq p_2</M>, let <M>l</M> be the line through <M>p_1</M>
     and&nbsp;<M>p_2</M>, otherwise let <M>l</M> be the tangent to the
-    curve&nbsp;<M>C</M> given by the above equation in the point
+    curve&nbsp;<M>C</M> given by the above equation at the point
     <M>p_1 = p_2</M>. The line <M>l</M> intersects <M>C</M> in a third
     point, say&nbsp;<M>p_3</M>. If <M>l</M> does not intersect the curve in
     a third affine point, then set <M>p_3 := \infty</M>.
